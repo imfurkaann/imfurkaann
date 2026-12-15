@@ -22,44 +22,46 @@ I work in small steps I can review: research the problem, write the code, reprod
 
 ## Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,sklearn,mongodb,git,vscode,azure,aws,gcp&perline=8" alt="Python, scikit-learn, MongoDB, Git, VS Code, Azure, AWS, Google Cloud" />
-</p>
-
 **LLMs and agents**
 
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1c3c3c?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Llama-0467df?style=flat-square&logo=meta&logoColor=white" alt="Llama" />
-  <img src="https://img.shields.io/badge/RAG-57606a?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Vector_search-57606a?style=flat-square" alt="Vector search" />
-  <img src="https://img.shields.io/badge/Claude_Code-d97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Codex-57606a?style=flat-square" alt="Codex" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/langchain.svg" width="40" height="40" alt="LangChain" /><br /><sub><b>LangChain</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/meta-icon.svg" width="40" height="40" alt="Llama" /><br /><sub><b>Llama</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/mdi/text-box-search-outline.svg?color=%2300b3a4" width="40" height="40" alt="RAG" /><br /><sub><b>RAG</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/mdi/graph-outline.svg?color=%237c5cff" width="40" height="40" alt="Vector search" /><br /><sub><b>Vector search</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/claude-icon.svg" width="40" height="40" alt="Claude Code" /><br /><sub><b>Claude Code</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310a37f" width="40" height="40" alt="Codex" /><br /><sub><b>Codex</b></sub></td>
+  </tr>
+</table>
 
 **Data and ML**
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-57606a?style=flat-square" alt="SQL" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/scikit--learn-f7931e?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Matplotlib-57606a?style=flat-square" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-57606a?style=flat-square" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Jupyter-f37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/python.svg" width="40" height="40" alt="Python" /><br /><sub><b>Python</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/mdi/database.svg?color=%2338a1db" width="40" height="40" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/simple-icons/pandas.svg?color=%23e70488" width="40" height="40" alt="Pandas" /><br /><sub><b>Pandas</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/numpy.svg" width="40" height="40" alt="NumPy" /><br /><sub><b>NumPy</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/devicon/scikitlearn.svg" width="40" height="40" alt="scikit-learn" /><br /><sub><b>scikit-learn</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/matplotlib-icon.svg" width="40" height="40" alt="Matplotlib" /><br /><sub><b>Matplotlib</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/seaborn-icon.svg" width="40" height="40" alt="Seaborn" /><br /><sub><b>Seaborn</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/jupyter.svg" width="40" height="40" alt="Jupyter" /><br /><sub><b>Jupyter</b></sub></td>
+  </tr>
+</table>
 
 **Cloud and tools**
 
-<p>
-  <img src="https://img.shields.io/badge/Azure-57606a?style=flat-square" alt="Azure" />
-  <img src="https://img.shields.io/badge/AWS-57606a?style=flat-square" alt="AWS" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285f4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS_Code-57606a?style=flat-square" alt="VS Code" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/microsoft-azure.svg" width="40" height="40" alt="Azure" /><br /><sub><b>Azure</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/simple-icons/amazonaws.svg?color=%23ff9900" width="40" height="40" alt="AWS" /><br /><sub><b>AWS</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/google-cloud.svg" width="40" height="40" alt="Google Cloud" /><br /><sub><b>Google Cloud</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/mongodb-icon.svg" width="40" height="40" alt="MongoDB" /><br /><sub><b>MongoDB</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/git-icon.svg" width="40" height="40" alt="Git" /><br /><sub><b>Git</b></sub></td>
+    <td align="center" width="112"><img src="https://api.iconify.design/logos/visual-studio-code.svg" width="40" height="40" alt="VS Code" /><br /><sub><b>VS Code</b></sub></td>
+  </tr>
+</table>
 
 ## Say hi
 
