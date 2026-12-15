@@ -20,22 +20,6 @@ I build LLM systems that stay grounded in the right context, agents that can act
 
 I work in small steps I can review: research the problem, write the code, reproduce and fix the bugs, then ship.
 
-## Now
-
-| | |
-|---|---|
-| **Role** | Software and AI Engineer at CloudSpark |
-| **Working on** | FinOps across Azure and AWS, and AI-powered projects |
-| **Focus** | Context-driven LLMs, autonomous agents, token and cost budgets |
-
-## Experience
-
-| Period | Role | What I built |
-|---|---|---|
-| Nov 2026 – now | **Software and AI Engineer**, CloudSpark | FinOps across Azure and AWS; projects built with AI |
-| Jun 2023 – Dec 2023 | **AI Developer**, CranioCatch | Synthetic sign language dataset (Stable Diffusion, ControlNet); RAG for dentists; local Llama inference and RAG for language schools |
-| Dec 2022 – Jun 2023 | **Data Scientist Intern**, Nevisoft | Reusable ML workflows; kidney disease classifier on clinical data; model that forecasts production faults from sensor data about four hours earlier |
-
 ## Tech stack
 
 <p>
