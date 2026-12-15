@@ -47,34 +47,34 @@ I work in small steps I can review: research the problem, write the code, reprod
 <p>
   <img src="https://img.shields.io/badge/LangChain-1c3c3c?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/Llama-0467df?style=flat-square&logo=meta&logoColor=white" alt="Llama" />
-  <img src="https://img.shields.io/badge/RAG-141414?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Vector_search-141414?style=flat-square" alt="Vector search" />
+  <img src="https://img.shields.io/badge/RAG-57606a?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Vector_search-57606a?style=flat-square" alt="Vector search" />
   <img src="https://img.shields.io/badge/Claude_Code-d97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Codex-141414?style=flat-square" alt="Codex" />
+  <img src="https://img.shields.io/badge/Codex-57606a?style=flat-square" alt="Codex" />
 </p>
 
 **Data and ML**
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-141414?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-57606a?style=flat-square" alt="SQL" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/scikit--learn-f7931e?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Matplotlib-141414?style=flat-square" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-141414?style=flat-square" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/Matplotlib-57606a?style=flat-square" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-57606a?style=flat-square" alt="Seaborn" />
   <img src="https://img.shields.io/badge/Jupyter-f37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
 
 **Cloud and tools**
 
 <p>
-  <img src="https://img.shields.io/badge/Azure-141414?style=flat-square" alt="Azure" />
-  <img src="https://img.shields.io/badge/AWS-141414?style=flat-square" alt="AWS" />
+  <img src="https://img.shields.io/badge/Azure-57606a?style=flat-square" alt="Azure" />
+  <img src="https://img.shields.io/badge/AWS-57606a?style=flat-square" alt="AWS" />
   <img src="https://img.shields.io/badge/Google_Cloud-4285f4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
   <img src="https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS_Code-141414?style=flat-square" alt="VS Code" />
+  <img src="https://img.shields.io/badge/VS_Code-57606a?style=flat-square" alt="VS Code" />
 </p>
 
 ## Say hi
