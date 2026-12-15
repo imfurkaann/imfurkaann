@@ -26,12 +26,12 @@ I work in small steps I can review: research the problem, write the code, reprod
 
 <table>
   <tr>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/langchain.svg" width="40" height="40" alt="LangChain" /><br /><sub><b>LangChain</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/meta-icon.svg" width="40" height="40" alt="Llama" /><br /><sub><b>Llama</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/mdi/text-box-search-outline.svg?color=%2300b3a4" width="40" height="40" alt="RAG" /><br /><sub><b>RAG</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/mdi/graph-outline.svg?color=%237c5cff" width="40" height="40" alt="Vector search" /><br /><sub><b>Vector search</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/claude-icon.svg" width="40" height="40" alt="Claude Code" /><br /><sub><b>Claude Code</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310a37f" width="40" height="40" alt="Codex" /><br /><sub><b>Codex</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/simple-icons/langchain.svg?color=%232db5a0" width="40" height="40" alt="LangChain" /><br /><sub><b>LangChain</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/logos/meta-icon.svg" width="40" height="40" alt="Llama" /><br /><sub><b>Llama</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/mdi/text-box-search-outline.svg?color=%2300b3a4" width="40" height="40" alt="RAG" /><br /><sub><b>RAG</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/mdi/graph-outline.svg?color=%237c5cff" width="40" height="40" alt="Vector search" /><br /><sub><b>Vector search</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/logos/claude-icon.svg" width="40" height="40" alt="Claude Code" /><br /><sub><b>Claude Code</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310a37f" width="40" height="40" alt="Codex" /><br /><sub><b>Codex</b></sub></td>
   </tr>
 </table>
 
@@ -39,14 +39,14 @@ I work in small steps I can review: research the problem, write the code, reprod
 
 <table>
   <tr>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/python.svg" width="40" height="40" alt="Python" /><br /><sub><b>Python</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/mdi/database.svg?color=%2338a1db" width="40" height="40" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/simple-icons/pandas.svg?color=%23e70488" width="40" height="40" alt="Pandas" /><br /><sub><b>Pandas</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/numpy.svg" width="40" height="40" alt="NumPy" /><br /><sub><b>NumPy</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/devicon/scikitlearn.svg" width="40" height="40" alt="scikit-learn" /><br /><sub><b>scikit-learn</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/matplotlib-icon.svg" width="40" height="40" alt="Matplotlib" /><br /><sub><b>Matplotlib</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/seaborn-icon.svg" width="40" height="40" alt="Seaborn" /><br /><sub><b>Seaborn</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/jupyter.svg" width="40" height="40" alt="Jupyter" /><br /><sub><b>Jupyter</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/logos/python.svg" width="40" height="40" alt="Python" /><br /><sub><b>Python</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/mdi/database.svg?color=%2338a1db" width="40" height="40" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/simple-icons/pandas.svg?color=%23e70488" width="40" height="40" alt="Pandas" /><br /><sub><b>Pandas</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/logos/numpy.svg" width="40" height="40" alt="NumPy" /><br /><sub><b>NumPy</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/devicon/scikitlearn.svg" width="40" height="40" alt="scikit-learn" /><br /><sub><b>scikit&#8209;learn</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/logos/matplotlib-icon.svg" width="40" height="40" alt="Matplotlib" /><br /><sub><b>Matplotlib</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/logos/seaborn-icon.svg" width="40" height="40" alt="Seaborn" /><br /><sub><b>Seaborn</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/logos/jupyter.svg" width="40" height="40" alt="Jupyter" /><br /><sub><b>Jupyter</b></sub></td>
   </tr>
 </table>
 
@@ -54,12 +54,12 @@ I work in small steps I can review: research the problem, write the code, reprod
 
 <table>
   <tr>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/microsoft-azure.svg" width="40" height="40" alt="Azure" /><br /><sub><b>Azure</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/simple-icons/amazonaws.svg?color=%23ff9900" width="40" height="40" alt="AWS" /><br /><sub><b>AWS</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/google-cloud.svg" width="40" height="40" alt="Google Cloud" /><br /><sub><b>Google Cloud</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/mongodb-icon.svg" width="40" height="40" alt="MongoDB" /><br /><sub><b>MongoDB</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/git-icon.svg" width="40" height="40" alt="Git" /><br /><sub><b>Git</b></sub></td>
-    <td align="center" width="112"><img src="https://api.iconify.design/logos/visual-studio-code.svg" width="40" height="40" alt="VS Code" /><br /><sub><b>VS Code</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/logos/microsoft-azure.svg" width="40" height="40" alt="Azure" /><br /><sub><b>Azure</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/simple-icons/amazonaws.svg?color=%23ff9900" width="40" height="40" alt="AWS" /><br /><sub><b>AWS</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/logos/google-cloud.svg" width="40" height="40" alt="Google Cloud" /><br /><sub><b>Google Cloud</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/logos/mongodb-icon.svg" width="40" height="40" alt="MongoDB" /><br /><sub><b>MongoDB</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/logos/git-icon.svg" width="40" height="40" alt="Git" /><br /><sub><b>Git</b></sub></td>
+    <td align="center" width="120"><img src="https://api.iconify.design/logos/visual-studio-code.svg" width="40" height="40" alt="VS Code" /><br /><sub><b>VS Code</b></sub></td>
   </tr>
 </table>
 
