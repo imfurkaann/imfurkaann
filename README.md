@@ -39,12 +39,12 @@ I work in small steps I can review: research the problem, write the code, reprod
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,sqlite,mongodb,git,vscode,azure,aws,gcp,jupyter&perline=9" alt="Python, SQL, MongoDB, Git, VS Code, Azure, AWS, Google Cloud, Jupyter" />
+  <img src="https://skillicons.dev/icons?i=python,mongodb,git,vscode,azure,aws,gcp,jupyter&perline=9" alt="Python, MongoDB, Git, VS Code, Azure, AWS, Google Cloud, Jupyter" />
 </p>
 
-**LLMs and agents:** LangChain · Llama · RAG · vector search · Claude Code · Codex
-**Data and ML:** Pandas · NumPy · scikit-learn · Matplotlib · Seaborn · model evaluation · time series
-**Cloud:** Azure · AWS · Google Cloud · MongoDB
+- **LLMs and agents:** LangChain · Llama · RAG · vector search · Claude Code · Codex
+- **Data and ML:** Python · SQL · Pandas · NumPy · scikit-learn · Matplotlib · Seaborn · model evaluation · time series
+- **Cloud and tools:** Azure · AWS · Google Cloud · MongoDB · Git · VS Code · Jupyter
 
 ## Selected work
 
