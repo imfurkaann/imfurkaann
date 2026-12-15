@@ -39,18 +39,43 @@ I work in small steps I can review: research the problem, write the code, reprod
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,mongodb,git,vscode,azure,aws,gcp,jupyter&perline=9" alt="Python, MongoDB, Git, VS Code, Azure, AWS, Google Cloud, Jupyter" />
+  <img src="https://skillicons.dev/icons?i=python,sklearn,mongodb,git,vscode,azure,aws,gcp&perline=8" alt="Python, scikit-learn, MongoDB, Git, VS Code, Azure, AWS, Google Cloud" />
 </p>
 
-- **LLMs and agents:** LangChain · Llama · RAG · vector search · Claude Code · Codex
-- **Data and ML:** Python · SQL · Pandas · NumPy · scikit-learn · Matplotlib · Seaborn · model evaluation · time series
-- **Cloud and tools:** Azure · AWS · Google Cloud · MongoDB · Git · VS Code · Jupyter
+**LLMs and agents**
 
-## Selected work
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1c3c3c?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Llama-0467df?style=flat-square&logo=meta&logoColor=white" alt="Llama" />
+  <img src="https://img.shields.io/badge/RAG-141414?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Vector_search-141414?style=flat-square" alt="Vector search" />
+  <img src="https://img.shields.io/badge/Claude_Code-d97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Codex-141414?style=flat-square" alt="Codex" />
+</p>
 
-- [**personal-website**](https://github.com/imfurkaann/personal-website): my site at [imfurkaann.com](https://imfurkaann.com). Next.js, TypeScript, Tailwind CSS, a portrait drawn with particles you can scatter with the mouse.
-- [**hotel_ai**](https://github.com/imfurkaann/hotel_ai): AI project, active this month.
-- [**autoML**](https://github.com/imfurkaann/autoML): Python AutoML experiments.
+**Data and ML**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-141414?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/scikit--learn-f7931e?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Matplotlib-141414?style=flat-square" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-141414?style=flat-square" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/Jupyter-f37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+</p>
+
+**Cloud and tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Azure-141414?style=flat-square" alt="Azure" />
+  <img src="https://img.shields.io/badge/AWS-141414?style=flat-square" alt="AWS" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285f4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/VS_Code-141414?style=flat-square" alt="VS Code" />
+</p>
 
 ## Say hi
 
